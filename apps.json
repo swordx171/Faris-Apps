@@ -1,11 +1,11 @@
 {
  "maps": {
-  "code": 4,
-  "name": "0.4",
-  "file": "FPMaps-0.4.apk",
-  "sha256": "2b05e76b157c6913a721cf8efc2e03cb7d74aa32fdcc6edfe5643a009be754db",
-  "bytes": 44962868,
-  "ar": "خرائط البر والقطوع والمحميات، فتح المواقع من واتساب ومشاركتها، شعار جديد، وزر التحديث.",
-  "en": "Desert maps, tracks and reserves, places opened from WhatsApp and shared, a new icon, and the update button."
+  "code": 5,
+  "name": "0.5",
+  "file": "FPMaps-0.5.apk",
+  "sha256": "a7c75da19372b58f93f0d6b4bf3dd891eb976fdcb66e4b56b92654a1f23f6fee",
+  "bytes": 44968664,
+  "ar": "الأقمار الصناعية تشتغل بدون مفتاح، زر يوريك البر على الخريطة، وشعار جديد.",
+  "en": "Satellite works without a key, a button that shows the desert on the map, and a new icon."
  }
 }
