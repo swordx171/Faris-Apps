@@ -1,9 +1,9 @@
 {
  "maps": {
-  "code": 3,
-  "name": "0.3",
-  "file": "FPMaps-0.3.apk",
-  "sha256": "f4c21ec10bec62cdbc69ee29d00e333354cd637fda7345949bb777c343f4fa68",
+  "code": 4,
+  "name": "0.4",
+  "file": "FPMaps-0.4.apk",
+  "sha256": "2b05e76b157c6913a721cf8efc2e03cb7d74aa32fdcc6edfe5643a009be754db",
   "bytes": 44962868,
   "ar": "خرائط البر والقطوع والمحميات، فتح المواقع من واتساب ومشاركتها، شعار جديد، وزر التحديث.",
   "en": "Desert maps, tracks and reserves, places opened from WhatsApp and shared, a new icon, and the update button."
