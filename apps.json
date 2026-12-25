@@ -1,11 +1,11 @@
 {
  "maps": {
-  "code": 5,
-  "name": "0.5",
-  "file": "FPMaps-0.5.apk",
-  "sha256": "a7c75da19372b58f93f0d6b4bf3dd891eb976fdcb66e4b56b92654a1f23f6fee",
-  "bytes": 44968664,
-  "ar": "الأقمار الصناعية تشتغل بدون مفتاح، زر يوريك البر على الخريطة، وشعار جديد.",
-  "en": "Satellite works without a key, a button that shows the desert on the map, and a new icon."
+  "code": 6,
+  "name": "0.6",
+  "file": "FPMaps-0.6.apk",
+  "sha256": "65297d009a62fc54c04a15301adf9ddcfae5bd3818112a1047adbcc143e49f5a",
+  "bytes": 45078032,
+  "ar": "إعدادات وقوائم جديدة مرتبة، خيارات الخريطة من برا وقدامك الخريطة، حجم لوحة التعليمات، وشرح للبداية.",
+  "en": "New tidy settings and menus, quick map options over the map, turn panel sizes, and a short introduction."
  }
 }
