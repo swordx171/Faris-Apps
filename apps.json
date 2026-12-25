@@ -1,11 +1,11 @@
 {
  "maps": {
-  "code": 6,
-  "name": "0.6",
-  "file": "FPMaps-0.6.apk",
-  "sha256": "65297d009a62fc54c04a15301adf9ddcfae5bd3818112a1047adbcc143e49f5a",
-  "bytes": 45078032,
-  "ar": "إعدادات وقوائم جديدة مرتبة، خيارات الخريطة من برا وقدامك الخريطة، حجم لوحة التعليمات، وشرح للبداية.",
-  "en": "New tidy settings and menus, quick map options over the map, turn panel sizes, and a short introduction."
+  "code": 7,
+  "name": "0.7",
+  "file": "FPMaps-0.7.apk",
+  "sha256": "32d7908afdae94480ba1066d2c7039d3d301f349826998f58918eb2f8a818586",
+  "bytes": 45235874,
+  "ar": "الزحمة الحية على كل الشوارع بدون وجهة، خطوط مترو وباصات الرياض، وضع التضاريس، جودة الهواء ونقاط الحرائق، والسيارة تصغر لما تبعد الخريطة مع اختيار حجمها من الإعدادات.",
+  "en": "Live traffic on every road without a destination, Riyadh metro and bus lines, terrain view, air quality and fire points, and a car that shrinks when you zoom out, with a size choice in Settings."
  }
 }
