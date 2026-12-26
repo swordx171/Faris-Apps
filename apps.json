@@ -1,11 +1,11 @@
 {
  "maps": {
-  "code": 8,
-  "name": "0.8",
-  "file": "FPMaps-0.8.apk",
-  "sha256": "113b874d2523dfc562bd0f776fdc960eba9b1407b5eaafa83b9de4b9dd26f6aa",
-  "bytes": 46286161,
-  "ar": "زحمة أوضح وأقل غلط في الشوارع الصغيرة، صفحة لكل محل بالصور والنبذة ووقت القيادة، متى أطلع وزحمة الرياض، قوائم محفوظة بملاحظات وصور، بلاغات، بحث بالعربي والإنجليزي، جسور ثلاثية الأبعاد، وساعة 12",
-  "en": "Clearer traffic with fewer false jams on small streets, place pages with photos and drive time, when to go and Riyadh traffic, saved lists with notes and photos, reports, Arabic and English search, 3D bridges, 12-hour clock"
+  "code": 9,
+  "name": "0.9",
+  "file": "FPMaps-0.9.apk",
+  "sha256": "f8c63575a1afbd4d37c4f93a5e2b25774851f63209ae8ab066af462e18cd3836",
+  "bytes": 46302549,
+  "ar": "ترتيب جديد: البحث فوق والخريطة تملى الشاشة، قائمة تنزل لأصغر شريط، زحمة أنظف حسب التقريب، الشارع المقفل رمادي متقطع، وستلايت أوضح من بعيد",
+  "en": "New layout: search on top, a full-screen map and a sheet that shrinks to a small bar, cleaner traffic by zoom, closed roads shown dashed grey, clearer satellite"
  }
 }
