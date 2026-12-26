@@ -1,11 +1,11 @@
 {
  "maps": {
-  "code": 7,
-  "name": "0.7",
-  "file": "FPMaps-0.7.apk",
-  "sha256": "32d7908afdae94480ba1066d2c7039d3d301f349826998f58918eb2f8a818586",
-  "bytes": 45235874,
-  "ar": "الزحمة الحية على كل الشوارع بدون وجهة، خطوط مترو وباصات الرياض، وضع التضاريس، جودة الهواء ونقاط الحرائق، والسيارة تصغر لما تبعد الخريطة مع اختيار حجمها من الإعدادات.",
-  "en": "Live traffic on every road without a destination, Riyadh metro and bus lines, terrain view, air quality and fire points, and a car that shrinks when you zoom out, with a size choice in Settings."
+  "code": 8,
+  "name": "0.8",
+  "file": "FPMaps-0.8.apk",
+  "sha256": "113b874d2523dfc562bd0f776fdc960eba9b1407b5eaafa83b9de4b9dd26f6aa",
+  "bytes": 46286161,
+  "ar": "زحمة أوضح وأقل غلط في الشوارع الصغيرة، صفحة لكل محل بالصور والنبذة ووقت القيادة، متى أطلع وزحمة الرياض، قوائم محفوظة بملاحظات وصور، بلاغات، بحث بالعربي والإنجليزي، جسور ثلاثية الأبعاد، وساعة 12",
+  "en": "Clearer traffic with fewer false jams on small streets, place pages with photos and drive time, when to go and Riyadh traffic, saved lists with notes and photos, reports, Arabic and English search, 3D bridges, 12-hour clock"
  }
 }
