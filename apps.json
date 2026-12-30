@@ -1,11 +1,11 @@
 {
  "maps": {
-  "code": 9,
-  "name": "0.9",
-  "file": "FPMaps-0.9.apk",
-  "sha256": "f8c63575a1afbd4d37c4f93a5e2b25774851f63209ae8ab066af462e18cd3836",
-  "bytes": 46302549,
-  "ar": "ترتيب جديد: البحث فوق والخريطة تملى الشاشة، قائمة تنزل لأصغر شريط، زحمة أنظف حسب التقريب، الشارع المقفل رمادي متقطع، وستلايت أوضح من بعيد",
-  "en": "New layout: search on top, a full-screen map and a sheet that shrinks to a small bar, cleaner traffic by zoom, closed roads shown dashed grey, clearer satellite"
+  "code": 12,
+  "name": "0.12",
+  "file": "FPMaps-0.12.apk",
+  "sha256": "c0dd5a91821961822a07f68a933702d5d81cbf66157eeaebf76578392516f9ce",
+  "bytes": 49544515,
+  "ar": "تقريب أذكى أثناء القيادة، ترتيب أفضل للمسارات مع اقتراح مسار يوفر وقتك وتفضيل مسارك، شوارع الخدمة أوضح، بلاغات بالصوت وتحذير قبلها، وحفظ موقف السيارة",
+  "en": "Smarter zoom while driving, better route choices with time-saving suggestions and favourite routes, clearer service roads, voice reports with early warnings, and a saved parking spot"
  }
 }
